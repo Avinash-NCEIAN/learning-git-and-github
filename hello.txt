@@ -2,5 +2,3 @@ Hi, I am Avinash Kumar.
 My age is 24.
 Im software engineer.
 I like to play with Git.
-
-This is a change that will cause issuses in future.
