@@ -3,3 +3,4 @@ Add content.
 This is content from main branch and bug-branch.
 
 Some useful code 1.
+Some useful code 2.
